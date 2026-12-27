@@ -1,4 +1,4 @@
-/* Sea Salt Atlas · 海盐图志  /  Chloe  /  1.0.0 */
+/* Sea Salt Atlas · 海盐图志  /  Chloe  /  1.0.1 */
 
 body.theme-light {
   --study-page: #F8FCFA;
@@ -305,13 +305,6 @@ body .gh-sidebar-calendar .gh-mini-date.has-diary:not(.is-today)::after {
 }
 
 /* Optional journal extensions. Keep their native layout, controls and metadata handling. */
-body .gh-sidebar-calendar .gh-mini-date.is-today {
-  background: var(--interactive-accent) !important;
-  color: var(--text-on-accent) !important;
-}
-body .gh-sidebar-calendar .gh-mini-date.is-today.has-diary::after {
-  background: var(--text-on-accent);
-}
 body:is(.theme-light, .theme-dark) .daily-journal-home {
   --daily-journal-written: var(--study-title);
   --daily-journal-written-bg: var(--study-tint);
@@ -336,15 +329,6 @@ body:is(.theme-light, .theme-dark) .mj-page {
   --mj-muted: var(--text-muted);
   --mj-line: var(--background-modifier-border);
   --mj-tint: var(--study-alt);
-}
-body :is(.ij-primary, .mj-primary) {
-  background: var(--interactive-accent) !important;
-  border-color: var(--interactive-accent) !important;
-  color: var(--text-on-accent) !important;
-}
-body :is(.ij-primary, .mj-primary):hover {
-  background: var(--interactive-accent-hover) !important;
-  border-color: var(--interactive-accent-hover) !important;
 }
 body :is(.ij-empty-mark, .mj-empty-mark) { color: var(--study-second); }
 body :is(.ij-card, .mj-card) progress { accent-color: var(--study-accent); }
